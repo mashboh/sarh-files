@@ -15,9 +15,9 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/الإصدار-1.1.0-E11D48?style=for-the-badge" alt="Version 1.1.0" />
+  <img src="https://img.shields.io/badge/الإصدار-1.2.0-E11D48?style=for-the-badge" alt="Version 1.2.0" />
   <img src="https://img.shields.io/badge/اللغة-صَرح_100%25-D97706?style=for-the-badge" alt="100% Sarh" />
-  <img src="https://img.shields.io/badge/الحجم_التنفيذي-279_KB-10B981?style=for-the-badge" alt="279 KB Native Binary" />
+  <img src="https://img.shields.io/badge/الحجم_التنفيذي-288_KB-10B981?style=for-the-badge" alt="288 KB Native Binary" />
   <img src="https://img.shields.io/badge/النظام-Windows_11_x64-3B82F6?style=for-the-badge" alt="Windows 11 x64" />
   <a href="LICENSE-MIT"><img src="https://img.shields.io/badge/الترخيص-MIT_%2F_Apache--2.0-8B5CF6?style=for-the-badge" alt="MIT / Apache-2.0" /></a>
 </p>
@@ -41,7 +41,7 @@
 
 ## ✨ المزايا الرئيسية
 
-- **واجهة متجهية حديثة بلا نافذة كونسول (`Windows GUI Subsystem`)**: رسم ناعم الحواف (`Anti-Aliased SDF`)، زوايا دائرية، حدود دقيقة `1px`، خطوط `Segoe UI ClearType` متعددة الأحجام والأوزان بلا أي قصّ، دعم **Per-Monitor DPI v2**، نافذة قابلة للتكبير وتغيير الحجم، ودعم الوضع الداكن وخلفية `Windows 11 Mica`.
+- **واجهة متجهية حديثة بلا نافذة كونسول (`Windows GUI Subsystem`)**: نافذة Win32 أصلية مسجّلة بالكامل (`سحب شريط العنوان`، `تكبير/تصغير`، `تغيير الحجم`، `إغلاق فوري`، وظهور باسم وشعار التطبيق في شريط المهام ومدير المهام)، مع تحجيم تلقائي كامل لـ **Per-Monitor DPI v2** (مناسب تماماً لشاشات 1080p و2K و4K) وخطوط `Segoe UI ClearType` وشعار مخصّص مدمج.
 - **صفحة رئيسية ووصول سريع متكامل**: بطاقات الوصول السريع لمجلدات Windows الحقيقية (`سطح المكتب`، `التنزيلات`، `المستندات`، `الصور`، `الموسيقى`، `الفيديو`)، وعرض **أسماء الأقراص الفعلية** مع **شريط استهلاك المساحة** والمساحة الحرة بدقة.
 - **تبويبات متعددة ولوح مزدوج وسجل تنقل (`خلف / أمام`)**: بدّل بين المجلدات بسلاسة أو فعّل اللوح المزدوج (`F2`) للمقارنة والنسخ السريع.
 - **قائمة افتراضية (`Virtualized List`)**: ترسم الصفوف المرئية فقط لتصفح عشرات الآلاف من الملفات دون أي بطء.
@@ -82,7 +82,7 @@
 ## 🚀 التحميل والتشغيل
 
 ### 1. التشغيل المباشر (بنقرة واحدة — بلا نافذة كونسول)
-حمّل الملف التنفيذي الجاهز **`sarh-files-v1.1.0-windows-x64.exe`** من صفحة [الإصدارات (Releases)](../../releases/latest) وشغّله مباشرة على Windows 10 / Windows 11 (x64).
+حمّل الملف التنفيذي الجاهز **`sarh-files-v1.2.0-windows-x64.exe`** من صفحة [الإصدارات (Releases)](../../releases/latest) وشغّله مباشرة على Windows 10 / Windows 11 (x64).
 
 ### 2. البناء من المصدر بلغة صَرح (`1.4.0+`)
 
