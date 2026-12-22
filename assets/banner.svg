@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="ملفات صَرح — Sarh Files">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="55%" stop-color="#111C33"/>
+      <stop offset="100%" stop-color="#0F172E"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="folderGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="280" rx="20" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1197" height="277" rx="19" fill="none" stroke="#253347" stroke-width="2"/>
+  <rect x="0" y="274" width="1200" height="6" rx="3" fill="url(#gold)"/>
+
+  <!-- Decorative subtle grid lines -->
+  <g stroke="#1E293B" stroke-width="1" opacity="0.45">
+    <line x1="0" y1="70" x2="1200" y2="70"/>
+    <line x1="0" y1="140" x2="1200" y2="140"/>
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="240" y1="0" x2="240" y2="280"/>
+    <line x1="480" y1="0" x2="480" y2="280"/>
+    <line x1="720" y1="0" x2="720" y2="280"/>
+    <line x1="960" y1="0" x2="960" y2="280"/>
+  </g>
+
+  <!-- Modern Folder Emblem (Left) -->
+  <g transform="translate(88, 62)">
+    <rect x="0" y="0" width="156" height="156" rx="28" fill="#13203A" stroke="#D97706" stroke-width="2"/>
+    <path d="M30 50 C30 42 36 36 44 36 L68 36 L78 48 L114 48 C121 48 126 53 126 60 L126 110 C126 117 121 122 114 122 L42 122 C35 122 30 117 30 110 Z" fill="url(#folderGrad)"/>
+    <rect x="42" y="64" width="72" height="8" rx="4" fill="#0B1324" opacity="0.28"/>
+    <rect x="42" y="80" width="52" height="8" rx="4" fill="#0B1324" opacity="0.22"/>
+    <circle cx="106" cy="96" r="14" fill="#0B1324"/>
+    <path d="M100 96 L104 100 L113 91" fill="none" stroke="#FDE68A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Title & Subtitle (Center-Right, clean spacing, zero overlap) -->
+  <text x="1110" y="112" text-anchor="end" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="56" font-weight="700" fill="url(#gold)">ملفات صَرح</text>
+  <text x="1110" y="156" text-anchor="end" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="22" font-weight="500" fill="#F8FAFC">مدير ملفات عربي أصلي فائق السرعة لنظام Windows 11</text>
+  <text x="1110" y="192" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#94A3B8">Sarh Files — Native Windows 11 File Manager Built 100% in the Sarh Language</text>
+
+  <!-- Feature Pills -->
+  <g font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="14" font-weight="600">
+    <rect x="944" y="218" width="166" height="32" rx="16" fill="#1E293B" stroke="#D97706" stroke-width="1"/>
+    <text x="1027" y="239" text-anchor="middle" fill="#FDE68A">228 KB تنفيذي أصلي</text>
+
+    <rect x="756" y="218" width="174" height="32" rx="16" fill="#1E293B" stroke="#3B82F6" stroke-width="1"/>
+    <text x="843" y="239" text-anchor="middle" fill="#72C2FF">10,000 ملف في 7ms</text>
+
+    <rect x="572" y="218" width="170" height="32" rx="16" fill="#1E293B" stroke="#10B981" stroke-width="1"/>
+    <text x="657" y="239" text-anchor="middle" fill="#4ADE81">تصفح ZIP + Quick Look</text>
+
+    <rect x="382" y="218" width="176" height="32" rx="16" fill="#1E293B" stroke="#8B5CF6" stroke-width="1"/>
+    <text x="470" y="239" text-anchor="middle" fill="#E2E8F0">Win11 Dark Mode + Mica</text>
+  </g>
+</svg>
