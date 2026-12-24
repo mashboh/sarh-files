@@ -4,6 +4,58 @@
 
 <br />
 
+<p dir="rtl">
+  <strong>منظومة وتطبيقات أصلية مبنية 100% بلغة «صَرح» — انقر على أي شعار للانتقال مباشرة إلى المشروع</strong><br />
+  <sub>Official Sarh Ecosystem — Native Applications Powered 100% by Sarh (Click any emblem to open)</sub>
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="138">
+      <a href="https://github.com/mashboh/sarh">
+        <img src="assets/ecosystem/sarh-logo.svg" alt="لغة صَرح — Sarh Language" width="98" /><br />
+        <strong>لغة صَرح</strong>
+      </a><br />
+      <sub>المترجم الذاتي والنواة</sub>
+    </td>
+    <td align="center" width="138">
+      <a href="https://github.com/mashboh/sarh-files">
+        <img src="assets/ecosystem/app-sarh-files.svg" alt="ملفات صَرح — Sarh Files" width="98" /><br />
+        <strong>ملفات صَرح</strong>
+      </a><br />
+      <sub>مدير ملفات Windows 11</sub>
+    </td>
+    <td align="center" width="138">
+      <a href="https://github.com/mashboh/frame-sarh">
+        <img src="assets/ecosystem/app-frame-sarh.svg" alt="إطار صَرح — Frame Sarh" width="98" /><br />
+        <strong>إطار صَرح</strong>
+      </a><br />
+      <sub>محرك خلفيات حية</sub>
+    </td>
+    <td align="center" width="138">
+      <a href="https://github.com/mashboh/sarhdive">
+        <img src="assets/ecosystem/app-sarhdive.svg" alt="غوص صَرح — SarhDive" width="98" /><br />
+        <strong>غوص صَرح</strong>
+      </a><br />
+      <sub>تحكم ذكي وMCP</sub>
+    </td>
+    <td align="center" width="138">
+      <a href="https://github.com/mashboh/obssarh">
+        <img src="assets/ecosystem/app-obssarh.svg" alt="أوبس صَرح — ObsSarh" width="98" /><br />
+        <strong>أوبس صَرح</strong>
+      </a><br />
+      <sub>تسجيل شاشة H.264</sub>
+    </td>
+    <td align="center" width="138">
+      <a href="https://github.com/mashboh/twitch-sarh">
+        <img src="assets/ecosystem/app-twitch-sarh.svg" alt="تويتش صَرح — Twitch-Sarh" width="98" /><br />
+        <strong>تويتش صَرح</strong>
+      </a><br />
+      <sub>عميل بث مباشر ودردشة</sub>
+    </td>
+  </tr>
+</table>
+
 <h1>ملفات صَرح 3.0 — Sarh Files 3.0</h1>
 
 <p dir="rtl">

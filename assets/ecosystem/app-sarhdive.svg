@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="غوص صَرح — SarhDive">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#251C3A"/>
+      <stop offset="60%" stop-color="#0E172A"/>
+      <stop offset="100%" stop-color="#070C17"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="35%" stop-color="#FBBF24"/>
+      <stop offset="75%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="45%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#9F1239"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="42%" r="42%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <circle cx="256" cy="256" r="240" fill="url(#bgGrad)"/>
+  <g fill="none" stroke="url(#goldGrad)" stroke-width="5" opacity="0.92" filter="url(#softShadow)">
+    <rect x="92" y="92" width="328" height="328" rx="22"/>
+    <rect x="92" y="92" width="328" height="328" rx="22" transform="rotate(45 256 256)"/>
+  </g>
+  <circle cx="256" cy="256" r="204" fill="#0B1324" stroke="url(#goldGrad)" stroke-width="4.5"/>
+  <circle cx="256" cy="256" r="190" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="10 8"/>
+  <circle cx="256" cy="256" r="184" fill="url(#coreGlow)"/>
+
+  <g fill="url(#goldGrad)">
+    <polygon points="256,34 265,48 256,62 247,48"/>
+    <polygon points="256,450 265,464 256,478 247,464"/>
+    <polygon points="34,256 48,247 62,256 48,265"/>
+    <polygon points="450,256 464,247 478,256 464,265"/>
+  </g>
+
+  <!-- AI Desktop Control Shield + Precision Cursor -->
+  <g filter="url(#softShadow)">
+    <circle cx="256" cy="222" r="98" fill="none" stroke="#38BDF8" stroke-width="4" stroke-dasharray="12 10" opacity="0.72"/>
+    <path d="M256 126 L336 156 L336 220 C336 274 300 308 256 326 C212 308 176 274 176 220 L176 156 Z" fill="url(#shieldGrad)" stroke="#FEF08A" stroke-width="4"/>
+    <!-- Precision Pointer -->
+    <path d="M234 172 L234 264 L256 242 L274 276 L290 268 L272 234 L302 234 Z" fill="#F8FAFC"/>
+  </g>
+
+  <!-- Arabic Wordmark -->
+  <text x="256" y="396"
+        text-anchor="middle"
+        direction="rtl"
+        font-family="'Segoe UI', 'Tajawal', 'Cairo', 'Tahoma', sans-serif"
+        font-size="44"
+        font-weight="800"
+        fill="url(#goldGrad)"
+        filter="url(#softShadow)">غوص صَرح</text>
+</svg>

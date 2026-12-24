@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="شعار لغة صَرح — Sarh Programming Language Logo">
+  <defs>
+    <!-- Deep obsidian-navy radial background -->
+    <radialGradient id="bgGrad" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#1A2B4C"/>
+      <stop offset="60%" stop-color="#0E172A"/>
+      <stop offset="100%" stop-color="#070C17"/>
+    </radialGradient>
+
+    <!-- Luminous Sarh Gold gradient -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="35%" stop-color="#FBBF24"/>
+      <stop offset="75%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+
+    <!-- Vertical architectural gold -->
+    <linearGradient id="spireGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="30%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+
+    <!-- Metallic titanium-silver for systems pillars -->
+    <linearGradient id="silverGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="45%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+
+    <!-- Subtle inner glow -->
+    <radialGradient id="coreGlow" cx="50%" cy="42%" r="42%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Outer rounded-hex / octagonal architectural badge backing -->
+  <circle cx="256" cy="256" r="240" fill="url(#bgGrad)"/>
+
+  <!-- 8-point geometric citadel star (Rub el Hizb precision ring — systems gear/star fusion) -->
+  <g fill="none" stroke="url(#goldGrad)" stroke-width="5" opacity="0.92" filter="url(#softShadow)">
+    <rect x="92" y="92" width="328" height="328" rx="22"/>
+    <rect x="92" y="92" width="328" height="328" rx="22" transform="rotate(45 256 256)"/>
+  </g>
+
+  <!-- Precision systems ring with subtle tick notches -->
+  <circle cx="256" cy="256" r="204" fill="#0B1324" stroke="url(#goldGrad)" stroke-width="4.5"/>
+  <circle cx="256" cy="256" r="190" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="10 8"/>
+  <circle cx="256" cy="256" r="184" fill="url(#coreGlow)"/>
+
+  <!-- Cardinal diamond rivets (systems precision markers) -->
+  <g fill="url(#goldGrad)">
+    <polygon points="256,34 265,48 256,62 247,48"/>
+    <polygon points="256,450 265,464 256,478 247,464"/>
+    <polygon points="34,256 48,247 62,256 48,265"/>
+    <polygon points="450,256 464,247 478,256 464,265"/>
+  </g>
+
+  <!-- Central Grand Edifice / Citadel Monolith ("صَرح") -->
+  <g filter="url(#softShadow)">
+    <!-- Stepped monumental foundation -->
+    <path d="M138 326 L374 326 L362 342 L150 342 Z" fill="url(#goldGrad)"/>
+    <path d="M156 308 L356 308 L366 322 L146 322 Z" fill="url(#silverGrad)" opacity="0.92"/>
+
+    <!-- Left & Right structural titanium columns -->
+    <polygon points="168,304 168,186 196,162 196,304" fill="url(#silverGrad)"/>
+    <polygon points="344,304 344,186 316,162 316,304" fill="url(#silverGrad)"/>
+
+    <!-- Inner column shadow bevels -->
+    <rect x="190" y="168" width="6" height="136" fill="#475569" opacity="0.7"/>
+    <rect x="316" y="168" width="6" height="136" fill="#475569" opacity="0.7"/>
+
+    <!-- Central soaring golden spire & pointed Arabic arch -->
+    <path d="M256 96
+             L304 152
+             L304 304
+             L278 304
+             L278 224
+             Q278 190 256 172
+             Q234 190 234 224
+             L234 304
+             L208 304
+             L208 152 Z"
+          fill="url(#spireGrad)"/>
+
+    <!-- Inner luminous arch highlight & keystone -->
+    <path d="M256 122 L286 156 L286 202 Q272 178 256 164 Q240 178 226 202 L226 156 Z"
+          fill="#0B1324" opacity="0.32"/>
+    <polygon points="256,128 267,145 256,162 245,145" fill="#FEF9C3"/>
+
+    <!-- Central glowing core pillar (symbolizing safe memory / zero-cost core) -->
+    <rect x="249" y="218" width="14" height="86" rx="7" fill="url(#silverGrad)"/>
+    <circle cx="256" cy="204" r="6" fill="#FEF08A"/>
+  </g>
+
+  <!-- Arabic Wordmark: صَرح (with crisp calligraphic angled fatḥa above ص) -->
+  <text x="256" y="408"
+        text-anchor="middle"
+        direction="rtl"
+        font-family="'Segoe UI', 'Tajawal', 'Cairo', 'Noto Sans Arabic', 'Tahoma', sans-serif"
+        font-size="68"
+        font-weight="800"
+        fill="url(#goldGrad)"
+        filter="url(#softShadow)">صرح</text>
+  <path d="M 312 349 L 284 361 L 281 355 L 309 343 Z" fill="url(#goldGrad)" filter="url(#softShadow)"/>
+</svg>
