@@ -56,21 +56,21 @@
   </tr>
 </table>
 
-<h1>ملفات صَرح 3.0 — Sarh Files 3.0</h1>
+<h1>ملفات صَرح 3.0.1 — Sarh Files 3.0.1</h1>
 
 <p dir="rtl">
-  <strong>بديل شامل فائق السرعة لمستكشف ملفات Windows 11 مبني 100% بلغة «صَرح» — قائمة زر أيمن متقدمة بقوائم فرعية منبثقة (ضغط / تحويل فيديو وصور وصوت / وسوم / تحديد)، نافذة إنشاء أرشيف تفاعلية (ZIP / 7z / tar.zst / tar.gz / TAR + تشفير AES-256-GCM + تقسيم أجزاء)، أدوات ذكية (محلّل المساحة + كاشف المكررات + SHA-256 / CRC32 + المنظّم التلقائي)، إعدادات منظّمة بـ 6 أقسام، بحث شامل (`Alt+Space`)، نسخ متوازي، دعم BitLocker، ومدير تنزيلات ومشاركة LAN في ملف واحد بحجم `~957 KiB`!</strong>
+  <strong>بديل شامل فائق السرعة لمستكشف ملفات Windows 11 مبني 100% بلغة «صَرح» — قائمة زر أيمن متقدمة بقوائم فرعية منبثقة (ضغط / تحويل فيديو وصور وصوت / وسوم / تحديد)، نافذة إنشاء أرشيف تفاعلية (ZIP / 7z / tar.zst / tar.gz / TAR + تشفير AES-256-GCM + تقسيم أجزاء)، أدوات ذكية (محلّل المساحة + كاشف المكررات + SHA-256 / CRC32 + المنظّم التلقائي)، إعدادات منظّمة بـ 6 أقسام، بحث شامل (`Alt+Space`)، نسخ متوازي، دعم BitLocker، ومدير تنزيلات ومشاركة LAN في ملف واحد بحجم `~960 KiB` (`983,040` بايت)!</strong>
 </p>
 
 <p dir="ltr">
-  <sub>An all-in-one native Windows 11 File Explorer replacement written 100% in <strong>Sarh</strong> — rich right-click context menu with quick action bar &amp; flyout submenus (Compress, dynamic Video/Audio/Image Convert, Tags, Select), interactive Create Archive dialog (ZIP/7z/tar.zst/tar.gz/TAR + native AES-256-GCM encryption + split volumes), Smart Tools Suite (Disk Usage, Duplicate Finder, SHA-256/CRC32 Hash Checker, Smart Organizer), 6-category Settings, <code>Alt+Space</code> Spotlight search, multi-threaded copy engine, BitLocker support, WinHTTP downloader, and LAN Share server in a single ~957 KiB native executable.</sub>
+  <sub>An all-in-one native Windows 11 File Explorer replacement written 100% in <strong>Sarh</strong> — rich right-click context menu with quick action bar &amp; flyout submenus (Compress, dynamic Video/Audio/Image Convert, Tags, Select), interactive Create Archive dialog (ZIP/7z/tar.zst/tar.gz/TAR + native AES-256-GCM encryption + split volumes), Smart Tools Suite (Disk Usage, Duplicate Finder, SHA-256/CRC32 Hash Checker, Smart Organizer), 6-category Settings, <code>Alt+Space</code> Spotlight search, multi-threaded copy engine, BitLocker support, WinHTTP downloader, and LAN Share server in a single ~960 KiB (983,040 bytes) native executable.</sub>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/الإصدار-3.0.0-E11D48?style=for-the-badge" alt="Version 3.0.0" />
+  <img src="https://img.shields.io/badge/الإصدار-3.0.1-E11D48?style=for-the-badge" alt="Version 3.0.1" />
   <img src="https://img.shields.io/badge/اللغة-صَرح_100%25-D97706?style=for-the-badge" alt="100% Sarh" />
-  <img src="https://img.shields.io/badge/الحجم_التنفيذي-957_KiB-10B981?style=for-the-badge" alt="957 KiB Native Binary" />
-  <img src="https://img.shields.io/badge/النظام-Windows_11_x64-3B82F6?style=for-the-badge" alt="Windows 11 x64" />
+  <img src="https://img.shields.io/badge/الحجم_التنفيذي-960_KiB-10B981?style=for-the-badge" alt="960 KiB Native Binary" />
+  <img src="https://img.shields.io/badge/الاختبارات-29%2F29_PASS_(26%2F26_محلي)-3B82F6?style=for-the-badge" alt="29/29 PASS" />
   <a href="LICENSE-MIT"><img src="https://img.shields.io/badge/الترخيص-MIT_%2F_Apache--2.0-8B5CF6?style=for-the-badge" alt="MIT / Apache-2.0" /></a>
 </p>
 
